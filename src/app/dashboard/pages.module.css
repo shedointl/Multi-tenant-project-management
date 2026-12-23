@@ -1,0 +1,43 @@
+.page { min-height: calc(100vh - 76px); padding: 38px 48px 56px; }
+.header { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 30px; }
+.header p { color: #16867a; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.header h1 { margin-top: 7px; font-size: 32px; letter-spacing: -.035em; }
+.primaryButton { border: 0; border-radius: 5px; padding: 11px 15px; background: #111; color: #fff; font-size: 12px; font-weight: 800; }
+.toolbar { display: flex; gap: 10px; margin-bottom: 18px; }
+.toolbar button { border: 1px solid #ddd; border-radius: 999px; padding: 8px 13px; background: #fff; color: #666; font-size: 11px; }
+.toolbar button:first-child { border-color: #16867a; color: #0d665f; }
+
+.projectGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.projectCard { border: 1px solid #e1e3e1; background: #fff; padding: 22px; }
+.projectCardHeader { display: flex; justify-content: space-between; align-items: center; }
+.projectIcon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 7px; color: #fff; font-weight: 800; }
+.projectCard h2 { margin: 24px 0 5px; font-size: 18px; }
+.projectCard p { color: #888; font-size: 11px; }
+.cardMeta { display: flex; justify-content: space-between; margin-top: 28px; color: #777; font-size: 10px; }
+.progress { height: 5px; margin-top: 9px; background: #e8e8e8; }
+.progress i { display: block; height: 100%; background: #16867a; }
+
+.taskTable { border: 1px solid #e1e3e1; background: #fff; }
+.taskRow { display: grid; grid-template-columns: 20px 1fr 180px 100px 32px; align-items: center; gap: 12px; min-height: 68px; padding: 10px 16px; border-bottom: 1px solid #ececec; }
+.taskRow:last-child { border-bottom: 0; }
+.check { width: 17px; height: 17px; border: 1px solid #aaa; border-radius: 50%; background: #fff; }
+.taskTitle b { display: block; font-size: 13px; }
+.taskTitle span, .taskProject, .taskDue { color: #888; font-size: 10px; }
+.taskProject { color: #555; }
+.initials { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #dff3ef; color: #0d665f; font-size: 9px; font-weight: 800; }
+
+.teamGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.memberCard { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 14px; border: 1px solid #e1e3e1; background: #fff; padding: 18px; }
+.memberAvatar { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: #dff3ef; color: #0d665f; font-weight: 800; }
+.memberCard h2 { font-size: 14px; }
+.memberCard p { color: #888; margin-top: 4px; font-size: 10px; }
+.role { color: #16867a; font-size: 10px; font-weight: 800; }
+
+@media (max-width: 1050px) { .projectGrid, .teamGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) {
+  .page { padding: 28px 20px; }
+  .header { align-items: flex-start; }
+  .projectGrid, .teamGrid { grid-template-columns: 1fr; }
+  .taskRow { grid-template-columns: 20px 1fr 32px; }
+  .taskProject, .taskDue { display: none; }
+}

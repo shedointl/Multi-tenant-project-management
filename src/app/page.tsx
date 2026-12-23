@@ -54,7 +54,7 @@ export default function Home() {
             between tenants.
           </p>
           <div className={styles.actions}>
-            <Link className={styles.primaryAction} href="/auth/login">
+            <Link className={styles.primaryAction} href="/dashboard">
               Get started
               <span aria-hidden="true">→</span>
             </Link>
