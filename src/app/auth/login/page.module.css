@@ -1,0 +1,50 @@
+.page { --sea-green: #16867a; min-height: 100vh; display: grid; grid-template-columns: minmax(420px, 1.05fr) minmax(440px, .95fr); background: #fff; color: #111; }
+.brandPanel { position: relative; overflow: hidden; min-height: 100vh; padding: 38px 56px; background: #111; color: #fff; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 800; }
+.brand > span { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--sea-green); }
+.brandMessage { position: relative; z-index: 2; max-width: 540px; margin-top: 80px; }
+.brandMessage p { color: #64cabc; font-size: 11px; font-weight: 800; letter-spacing: .18em; }
+.brandMessage h1 { max-width: 500px; margin: 18px 0 18px; font-size: clamp(42px, 5vw, 70px); line-height: .95; letter-spacing: -.055em; }
+.brandMessage > span { max-width: 460px; display: block; color: #aaa; font-size: 16px; line-height: 1.55; }
+.preview { position: absolute; width: 72%; height: 240px; right: -32px; bottom: 44px; overflow: hidden; border: 1px solid #555; border-radius: 8px 0 0 8px; background: #fff; color: #111; transform: rotate(-2deg); box-shadow: 0 24px 60px #0008; }
+.previewBar { height: 38px; display: flex; align-items: center; gap: 5px; padding-left: 14px; border-bottom: 1px solid #ddd; }
+.previewBar i { width: 7px; height: 7px; border-radius: 50%; background: #111; }
+.previewBody { height: calc(100% - 38px); display: grid; grid-template-columns: 115px 1fr; }
+.previewBody aside { display: flex; flex-direction: column; gap: 16px; padding: 20px 14px; background: #181818; color: #999; font-size: 9px; }
+.previewBody aside b { color: #fff; margin-bottom: 8px; }
+.previewBody aside span:first-of-type { color: #64cabc; }
+.previewBody > div { display: flex; flex-direction: column; padding: 34px 28px; }
+.previewBody small { color: var(--sea-green); font-size: 8px; font-weight: 800; }
+.previewBody strong { margin-top: 8px; font-size: 18px; }
+.previewProgress { height: 5px; margin-top: 38px; background: #ddd; }
+.previewProgress i { display: block; width: 68%; height: 100%; background: var(--sea-green); }
+
+.formPanel { position: relative; display: grid; place-items: center; min-height: 100vh; padding: 60px; }
+.formWrap { width: 100%; max-width: 410px; }
+.eyebrow { margin-bottom: 16px; color: var(--sea-green); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.formWrap h2 { font-size: 38px; letter-spacing: -.04em; }
+.subtitle { margin: 10px 0 34px; color: #777; font-size: 14px; }
+.form { display: flex; flex-direction: column; }
+.form label { margin-bottom: 8px; font-size: 12px; font-weight: 800; }
+.form input:not([type="checkbox"]) { height: 46px; margin-bottom: 20px; border: 1px solid #d0d0d0; border-radius: 4px; padding: 0 13px; background: #fff; color: #111; outline: none; }
+.form input:not([type="checkbox"]):focus { border-color: var(--sea-green); box-shadow: 0 0 0 3px #16867a18; }
+.passwordLabel { display: flex; justify-content: space-between; }
+.passwordLabel a { color: var(--sea-green); font-size: 11px; font-weight: 700; }
+.remember { display: flex; align-items: center; gap: 8px; margin: 0 0 22px; font-weight: 600 !important; }
+.remember input { accent-color: var(--sea-green); }
+.submit { height: 48px; display: flex; align-items: center; justify-content: space-between; border: 0; border-radius: 4px; padding: 0 18px; background: #111; color: #fff; font-size: 13px; font-weight: 800; cursor: pointer; }
+.submit:disabled { opacity: .65; cursor: wait; }
+.error { margin-bottom: 18px; border-left: 3px solid #b42318; padding: 10px 12px; background: #fff1f0; color: #8f1d15; font-size: 12px; }
+.signupPrompt { margin-top: 28px; color: #777; text-align: center; font-size: 12px; }
+.signupPrompt a { color: var(--sea-green); font-weight: 800; }
+.footer { position: absolute; bottom: 24px; color: #aaa; font-size: 10px; }
+.mobileBrand { display: none; }
+.loading { min-height: 100vh; display: grid; place-items: center; }
+
+@media (max-width: 900px) {
+  .page { grid-template-columns: 1fr; }
+  .brandPanel { display: none; }
+  .formPanel { min-height: 100vh; align-items: start; padding: 34px 24px 60px; }
+  .mobileBrand { display: block; width: 100%; font-size: 18px; font-weight: 800; }
+  .formWrap { margin-top: 70px; }
+}
